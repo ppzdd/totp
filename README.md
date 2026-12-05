@@ -2,7 +2,7 @@
 
 A lightweight TOTP authenticator that runs straight from the terminal. No external libraries, no bloated desktop apps, just pure Python.
 
-Built this because opening an app just to grab a 6-digit code every time gets annoying fast.
+Built this instead of relying on an app, installing it
 
 ## Features
 - Zero dependencies (uses only built-in Python modules)
